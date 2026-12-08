@@ -95,6 +95,19 @@ const projects = [
     demoLabel: "Prototype"
   },
   {
+    title: "INFO 356: Bridge Mental Health App",
+    image: "/projects/shots/info356.jpg",
+    webp: "/projects/shots/info356.webp",
+    imageAlt: "Three Bridge app screens: the Support tab, the handoff sheet, and the next-morning memory review",
+    tech: ["Interaction Design", "Design Ethics", "Prototyping", "JavaScript"],
+    description:
+      "Team prototype of an AI mental health support app with a real person one tap away. After a partner team's critique, we redesigned Human Handoff and Memory You Control across 23 screens.",
+    status: undefined,
+    github: "https://github.com/JosephDavisC/info356-bridge",
+    demo: "https://josephdavisc.github.io/info356-bridge/",
+    demoLabel: "Prototype"
+  },
+  {
     title: "INFO 498: Resonance Game Concept",
     image: "/projects/INFO_498_Resonance.webp",
     imageAlt: "INFO 498 Resonance character selection UI prototype",

@@ -6,6 +6,11 @@ All notable changes to uw.joechamdani.com, newest first. Dates are commit or mer
 
 Nothing yet.
 
+## [3.3.2] - 2026-12-08
+
+### Added
+- INFO 356 project: Bridge, a team prototype of an AI mental health support app
+
 ## [3.3.1] - 2026-11-24
 
 ### Changed
