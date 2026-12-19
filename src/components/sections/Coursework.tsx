@@ -25,7 +25,7 @@ interface Quarter {
 const uwQuarters: Quarter[] = [
   {
     label: "Autumn 2026",
-    inProgress: true,
+    note: "Dean's List",
     courses: [
       {
         code: "INFO 351",

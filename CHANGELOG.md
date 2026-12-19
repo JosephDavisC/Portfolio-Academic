@@ -6,6 +6,11 @@ All notable changes to uw.joechamdani.com, newest first. Dates are commit or mer
 
 Nothing yet.
 
+## [3.3.3] - 2026-12-18
+
+### Changed
+- Autumn 2026 is complete and on the Dean's List, so the coursework section no longer shows it as in progress
+
 ## [3.3.2] - 2026-12-08
 
 ### Added
