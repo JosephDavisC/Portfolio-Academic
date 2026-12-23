@@ -27,7 +27,7 @@ Live site: **[academic.joechamdani.com](https://academic.joechamdani.com)**
 
 ## Highlights
 
-- **Academic profile.** UW Informatics with a 3.96 GPA and the Dean's List every quarter, after an Associate in Arts (Direct Transfer Agreement) at Bellevue College with 90 credits transferred.
+- **Academic profile.** UW Informatics with a 3.92 GPA and the Dean's List every quarter, after an Associate in Arts (Direct Transfer Agreement) at Bellevue College with 90 credits transferred.
 - **Research and writing.** Three industry research reports published by Sector under its SectorONE research brand, clearly labelled as not peer reviewed, plus the INFO 300 research proposal on how people trust AI scam alerts compared to human ones.
 - **Honors.** Annual Dean's List 2025 to 2026, the Alan R. Spence Transfer Support Fund, 1st place at the Anthropic Claude Hackathon at UW, and the Norman and Camille Stromer Scholarship from the Bellevue College Foundation.
 - **Teaching and service.** Technical Officer at SWECC, an invited lecture on running BC Hacks 2024, and leadership of the Bellevue College Tech Club.

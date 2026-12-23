@@ -76,7 +76,7 @@ const Hero = () => {
 
             <p className="mt-4 text-lg leading-relaxed text-espresso/70 dark:text-slate-400 max-w-xl">
               I study how people trust AI systems, and build tools that make AI safer and institutions easier to navigate.
-              {" "}3.96 GPA, on the Dean's List every quarter.
+              {" "}3.92 GPA, on the Dean's List every quarter.
             </p>
 
             <div className="mt-9 flex flex-col sm:flex-row gap-4">

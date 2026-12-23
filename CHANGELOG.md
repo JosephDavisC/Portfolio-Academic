@@ -4,7 +4,9 @@ All notable changes to uw.joechamdani.com, newest first. Dates are commit or mer
 
 ## Next
 
-Nothing yet.
+### Changed
+- GPA updated to 3.92 across the site and the share card
+- Updated resume
 
 ## [3.3.3] - 2026-12-18
 

@@ -66,7 +66,7 @@ export default function About() {
                 <h4 className="text-lg font-heading font-bold text-espresso dark:text-white">University of Washington</h4>
                 <p className="font-mono text-xs text-espresso/70 dark:text-slate-400 mt-0.5 mb-2">BS in Informatics · 2025 to 2027</p>
                 <p className="text-espresso/75 dark:text-slate-300 text-[15px] leading-relaxed max-w-[60ch]">
-                  Senior at the iSchool with a 3.96 GPA, on the Dean's List every quarter and the Annual Dean's List for 2025 to 2026. Coursework across databases, data structures, client side development, design methods, and research methods.
+                  Senior at the iSchool with a 3.92 GPA, on the Dean's List every quarter and the Annual Dean's List for 2025 to 2026. Coursework across databases, data structures, client side development, design methods, and research methods.
                 </p>
               </li>
               <li className="pl-8 relative">
