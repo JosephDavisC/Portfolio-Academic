@@ -27,6 +27,7 @@ This site represents Joseph Davis Chamdani, the University of Washington Informa
 
 University of Washington, by quarter:
 
+- Winter 2027 (starts January 4): INFO 371 Advanced Methods in Data Science, INFO 474 Interactive Information Visualization, INFO 490 Practical Capstone I.
 - Autumn 2026 (Dean's List): INFO 351 Information Ethics and Policy, INFO 356 Moral Reasoning and Interaction Design, INFO 370 Core Methods in Data Science, ARCH 151 Appreciation of Architecture II.
 - Spring 2026 (Dean's List): INFO 330 Databases and Data Modeling, INFO 498 UX Design for Games, CSE 373 Data Structures and Algorithms, ARCH 150 Appreciation of Architecture I.
 - Winter 2026 (Dean's List, 4.0 quarter): INFO 290 Orientation to Informatics, INFO 340 Client-Side Development, INFO 360 Design Methods, INFO 380 Product and Information Systems Management.

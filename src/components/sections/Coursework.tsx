@@ -19,10 +19,38 @@ interface Quarter {
   label: string;
   note?: string;
   inProgress?: boolean;
+  starts?: string; // set until the first day of class, then swap for inProgress
   courses: Course[];
 }
 
 const uwQuarters: Quarter[] = [
+  {
+    label: "Winter 2027",
+    starts: "January 4",
+    courses: [
+      {
+        code: "INFO 371",
+        title: "Advanced Methods in Data Science",
+        area: "Data",
+        description: "Modern methods in applied data science on real-world data: supervised and unsupervised machine learning, experimental design, and causal inference. Follows INFO 370.",
+        skills: ["Machine Learning", "Experimental Design", "Causal Inference"]
+      },
+      {
+        code: "INFO 474",
+        title: "Interactive Information Visualization",
+        area: "Data",
+        description: "Techniques and theory for visualizing numbers, text, and relations, with practice designing, building, and evaluating interactive visualizations for the web.",
+        skills: ["Data Visualization", "Interaction Design", "Web Development"]
+      },
+      {
+        code: "INFO 490",
+        title: "Practical Capstone I",
+        area: "Software",
+        description: "First half of the Informatics senior capstone. A student-led team defines an information problem, plans the project, and delivers on it.",
+        skills: ["Capstone", "Project Planning", "Teamwork", "Professional Writing"]
+      }
+    ]
+  },
   {
     label: "Autumn 2026",
     note: "Dean's List",
@@ -402,6 +430,11 @@ function QuarterBlock({ quarter, school }: { quarter: Quarter; school: "uw" | "b
       <div className="md:sticky md:top-28 self-start">
         <p className="font-heading text-2xl font-bold text-espresso dark:text-slate-100">{quarter.label}</p>
         <div className="mt-1.5 flex flex-wrap md:flex-col items-start gap-x-3 gap-y-1">
+          {quarter.starts && (
+            <span className="font-mono text-xs font-semibold text-court-dark dark:text-[#93C5FD]">
+              Starts {quarter.starts}
+            </span>
+          )}
           {quarter.inProgress && (
             <span className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-court-dark dark:text-[#93C5FD]">
               <span className="h-1.5 w-1.5 rounded-full bg-court-dark dark:bg-[#60A5FA]" />
@@ -440,8 +473,9 @@ export default function Coursework() {
   );
   const bcFeatured = area === "All" ? bcFeaturedCourses : bcFeaturedCourses.filter((c) => c.area === area);
 
-  const uwCourseCount = uwQuarters.reduce((n, q) => n + q.courses.length, 0);
-  const completedQuarters = uwQuarters.filter((q) => !q.inProgress).length;
+  const completed = uwQuarters.filter((q) => !q.inProgress && !q.starts);
+  const uwCourseCount = completed.reduce((n, q) => n + q.courses.length, 0);
+  const completedQuarters = completed.length;
   const deansList = uwQuarters.filter((q) => q.note?.startsWith("Dean's List")).length;
 
   return (

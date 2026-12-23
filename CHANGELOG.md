@@ -6,6 +6,11 @@ All notable changes to uw.joechamdani.com, newest first. Dates are commit or mer
 
 Nothing yet.
 
+## [3.3.5] - 2026-12-23
+
+### Added
+- Winter 2027 courses: INFO 371, INFO 474 and INFO 490
+
 ## [3.3.4] - 2026-12-23
 
 ### Changed

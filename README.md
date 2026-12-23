@@ -31,7 +31,7 @@ Live site: **[academic.joechamdani.com](https://academic.joechamdani.com)**
 - **Research and writing.** Three industry research reports published by Sector under its SectorONE research brand, clearly labelled as not peer reviewed, plus the INFO 300 research proposal on how people trust AI scam alerts compared to human ones.
 - **Honors.** Annual Dean's List 2025 to 2026, the Alan R. Spence Transfer Support Fund, 1st place at the Anthropic Claude Hackathon at UW, and the Norman and Camille Stromer Scholarship from the Bellevue College Foundation.
 - **Teaching and service.** Technical Officer at SWECC, an invited lecture on running BC Hacks 2024, and leadership of the Bellevue College Tech Club.
-- **Coursework record.** A quarter by quarter ledger of UW courses from Autumn 2025 through Autumn 2026, with area filters and department badges, followed by Bellevue College coursework.
+- **Coursework record.** A quarter by quarter ledger of UW courses from Autumn 2025 through Winter 2027, with area filters and department badges, followed by Bellevue College coursework.
 - **Academic projects.** Eight class projects across INFO 200, 201, 300, 340, 360, 380 and 498, each linked to its code, live demo or report.
 - **Research interests.** AI security, applied AI in education, human AI interaction and the reliability of systems people depend on.
 
